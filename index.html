@@ -1,84 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Landing Page</title>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
 </head>
 <body>
-    <header class="hero">
-  <nav class="navbar">
-    <a class="logo" href="#">Header Logo</a>
+  <header class="header">
+    <nav class="navbar">
+      <div class="logo">Header Logo</div>
+      <div class="nav-links">
+        <a href="#">Header line one</a>
+        <a href="#">Header line two</a>
+        <a href="#">Header line three</a>
+      </div>
+    </nav>
 
-    <div class="nav-links">
-      <a href="#information">header link one</a>
-      <a href="#quote">header link two</a>
-      <a href="#signup">header link three</a>
+    <div class="header-content">
+      <div class="header-text">
+      <h1>This website is awesome!</h1>
+      <p>This website has some subtext that goes here under the main title. It's smaller font and the color is lower contrast.</p>
+        <button class="signup-button">Sign Up</button>
+      </div>
+
+      <div class="header-image">
+        <img src="header-image.jpg" alt="Header Image">
+      </div>
     </div>
-  </nav>
+  </header>
 
-  <div class="hero-content">
-    <div class="hero-copy">
-      <h1>This website is awesome</h1>
-      <p>
-        This website has some subtext that goes here under the main title.
-        It’s a smaller font and the color is lower contrast.
-      </p>
-      <a class="button" href="#signup">Sign up</a>
-    </div>
+  <main>
+    <section class="information">
+        <h2>Some random information</h2>
+        <div class="cards">
 
-    <div class="hero-image">This is a placeholder for an image</div>
-  </div>
-</header>
+          <article class="card">
+            <div class="illustration"></div>
+            <p>this is some subtext under an illustrtation or image</p>
+          </article>
 
-<main>
-  <section class="information" id="information">
-    <h2>Some random information.</h2>
+          <article class="card">
+            <div class="illustration"></div>
+            <p>this is some subtext under an illustrtation or image</p>
+          </article>
 
-    <div class="cards">
-      <article class="card">
-        <div class="illustration"></div>
-        <p>This is some subtext under an illustration or image</p>
-      </article>
+          <article class="card">
+            <div class="illustration"></div>
+            <p>this is some subtext under an illustrtation or image</p>
+          </article>
 
-      <article class="card">
-        <div class="illustration"></div>
-        <p>This is some subtext under an illustration or image</p>
-      </article>
+          <article class="card">
+            <div class="illustration"></div>
+            <p>this is some subtext under an illustrtation or image</p>
+          </article>
 
-      <article class="card">
-        <div class="illustration"></div>
-        <p>This is some subtext under an illustration or image</p>
-      </article>
+        </div>
+    </section>
 
-      <article class="card">
-        <div class="illustration"></div>
-        <p>This is some subtext under an illustration or image</p>
-      </article>
-    </div>
-  </section>
+    <section class="quote">
+      <div class="quote-text">
+        <blockquote>
+        This is an inspiring quote, or a testimonial from a customer. Maybe it's just filling up space, or maybe
+        people will actually read it. Who knows? All I know is that it looks nice.
+      </blockquote>
+      <p>-Thor, GhatGPT</p>
+      </div>
+    </section>
 
-  <section class="quote" id="quote">
-    <blockquote>
-      This is an inspiring quote, or a testimonial from a customer. Maybe
-      it’s just filling up space, or maybe people will actually read it.
-      Who knows? All I know is that it looks nice.
-    </blockquote>
-    <p class="quote-author">- Thor, God of Thunder</p>
-  </section>
+    <section class="call-to-action">
+      <div class="call-container">
+        <div class="call-text">
+          <h2>Call to action! It's time!</h2>
+          <p>Sign up for our product by clicking that button right over there</p>
+        </div>
 
-  <section class="call-to-action" id="signup">
-    <div>
-      <h2>Call to action! It’s time!</h2>
-      <p>Sign up for our product by clicking that button right over there!</p>
-    </div>
-    <a class="button button-outline" href="#">Sign up</a>
-  </section>
-</main>
+        <button class="signup-button">Sign up</button>
+      </div>
+    </section>
+  </main>
 
-<footer>
-  <p>Copyright © The Odin Project 2021</p>
-</footer>
+  <footer>
+    <p>Copyright ©️ The Odin Project 2021</p>
+  </footer>
 </body>
 </html>
